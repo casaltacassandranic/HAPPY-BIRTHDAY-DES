@@ -1,0 +1,44 @@
+<html>
+    <head>
+        <title>Happy Birthday!</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+       <section class="hero">
+        <img class="table" src="table.png" alt="">
+        <a href="index.html" class="backbtn">◀</a>
+
+        <div class="cake">
+            <img src="cake.png" alt="Birthday cake">
+
+            <a href="flowers.html"   class="hit h1" aria-label="Flowers layer"></a>
+            <a href="letters.html" class="hit h2" aria-label="Letters layer"></a>
+            <a href="music.html"   class="hit h3" aria-label="Music layer"></a>
+            <a href="museum.html" class="hit h4" aria-label="Museum layer"></a>
+        </div>
+            <button class="candle" onclick="blowcandle()" aria-label="Toggle candle">
+                <img id="candle-img" src="candle-lit.png" alt="Lit candle">
+            </button>
+        <div class="pixelart-to-css"></div>
+        </section>
+        <script>
+            const LIT_SRC = "candle-lit.png";
+            const BLOWN_SRC = "candle-blown.png";
+
+            function blowcandle() {
+                const btn = document.querySelector(".candle");
+                const img = document.getElementById("candle-img");
+
+                if (!btn.classList.contains("blown")) {
+                    btn.classList.add("blown");
+                    img.src = BLOWN_SRC;
+                    img.alt = "Blown-out candle";
+                } else {
+                    btn.classList.remove("blown");
+                    img.src = LIT_SRC;
+                    img.alt = "Lit candle";
+                }
+            }
+        </script>
+    </body>
+</html>

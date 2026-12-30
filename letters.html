@@ -1,0 +1,41 @@
+<html>
+    <head>
+        <title>Happy Birthday!</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <section class="background">
+            <a href="homepage.html" class="backbtn">◀</a>
+            <button class="letter" id="openBtn" aria-label="Open the letter">
+                <img src="clsltr.png" class="cls" alt="Closed envelope">
+            </button>
+
+            <div class="overlay" id="overlay" hidden>
+                <div class="paper">
+                    <button class="close" id="closeBtn" aria-label="Close the letter">&times;</button>
+                    <img src="letter.png" class="letter-img" alt="Birthday letter">
+                </div>
+            </div>
+        </section>
+
+        <script>
+            const openBtn = document.getElementById('openBtn');
+            const closeBtn = document.getElementById('closeBtn');
+            const overlay = document.getElementById('overlay');
+
+            openBtn.addEventListener('click', () => {
+                openBtn.classList.add('opening');
+                setTimeout(() => {
+                    overlay.hidden = false;
+                    closeBtn.focus();
+                }, 400);
+            });
+
+            closeBtn.addEventListener('click', () => {
+                overlay.hidden = true;
+                openBtn.classList.remove('opening');
+                openBtn.focus();
+            });
+        </script>
+    </body>
+</html>

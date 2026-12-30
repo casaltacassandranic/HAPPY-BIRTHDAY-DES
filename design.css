@@ -1,0 +1,76 @@
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+.hero {
+  background-image: url("bg.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  height: 100vh;        /* exactly one screen */
+  overflow: hidden;     /* nothing can push it taller */
+}
+
+.hero img {
+  display: block;       /* removes the gap under the image */
+  padding-left: 80px;
+  margin-top: 0;
+  max-height: 100%;     /* image can't be taller than the hero */
+  max-width: 100%;
+}
+.img-btn {
+  background: none;   /* remove the grey button look */
+  border: none;       /* remove the border */
+  padding: 0;
+  cursor: pointer;    /* hand cursor on hover */
+}
+.img-btn img {
+  transition: transform 0.2s;
+}
+
+.img-btn:hover img {
+  transform: scale(1.1);
+}
+
+.party {
+  background-image: url("partybg.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  height: 100vh;        /* exactly one screen */
+  overflow: hidden;     /
+}
+
+.table {
+  text-align: center;
+}
+
+.table img {
+  margin-top: 60px;
+  width: 1200px;  
+  max-width: 100%;
+  height: auto;
+}
+
+.miffy {
+    text-align: left;
+    position: relative;
+    z-index: 10;
+}
+
+.miffy img {
+    margin-top: 60px;
+    width: 400px;
+    max-width: none;
+    height: auto;
+}
+
+
+
